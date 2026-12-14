@@ -1,0 +1,16 @@
+# Fichiers générés et dépendances
+node_modules/
+.next/
+out/
+data/
+*.log
+.dev.log
+
+# Environnement
+.env
+.env.local
+.env*.local
+
+# Système
+.DS_Store
+Thumbs.db
